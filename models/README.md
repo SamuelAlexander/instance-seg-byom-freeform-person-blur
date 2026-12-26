@@ -17,7 +17,7 @@ Make them executable after cloning: `chmod +x models/*.eim`
 Both stages are deployed through **BYOM (Bring Your Own Model)**:
 
 - **Stage 1 — YOLOX detector:** upload the ONNX with a YOLO/YOLOX output parser.
-  🔗 *[placeholder: Edge Impulse project page]* · 🔗 *[placeholder: ONNX download]*
-- **Stage 2 — YOLO11n-seg:** upload the ONNX with **Freeform** output, 640×640, `0..1` scaling (see the main [README](../README.md#5-stage-2--instance-segmentation-via-byom-freeform)).
+  Mine is a public [Edge Impulse project](https://studio.edgeimpulse.com/public/717280/live) you can clone.
+- **Stage 2 — YOLO11n-seg:** upload the ONNX with **Freeform** output, 640×640, `0..1` scaling (see the main [README](../README.md#stage-2-instance-segmentation-with-byom-freeform)).
 
 In each project: **Deployment → select your target** (e.g. `Linux (AARCH64)`, `Raspberry Pi`, `macOS`) **→ Build**, then drop the resulting `.eim` here.
